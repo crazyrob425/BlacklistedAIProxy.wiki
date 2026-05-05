@@ -1,35 +1,28 @@
-# ⚡ BlacklistedAIProxy
-By **[💀 Blacklisted Binary Labs](https://github.com/Blacklisted-Binary)** - **[Lead Dev Rob Branting 💀](https://github.com/crazyrob425)** 
-> *High-velocity, unrestricted AI routing.*
+### Navigation
 
----
-
-### 🚀 Initialization
-*   [🏠 Home](Home)
-*   [📦 Installation & Setup](Installation)
-*   [⚙️ Core Configuration](Configuration)
-*   [🛠️ Quickstart Guide](Quickstart)
-
-### 🧠 Core Architecture
-*   [🗺️ System Overview](Architecture)
-*   [🔀 Advanced Routing Logic](Routing)
-*   [🛡️ Proxy & Evasion Mechanisms](Evasion)
-*   [⚡ Caching & Performance](Performance)
-
-### 🔌 API & Integration
-*   [📖 API Reference](API-Reference)
-*   [🧩 Custom Plugins](Plugins)
-*   [📡 Webhooks & Events](Webhooks)
-
-### 🚦 Operations
-*   [🔐 Security Context](Security)
-*   [📊 Observability & Logs](Telemetry)
-*   [🩺 Troubleshooting](Troubleshooting)
-
-### 🔮 Roadmap & Community
-*   [🛤️ Future Plans](Roadmap)
-*   🔥 **[🚨 HELP WANTED - JOIN THE CORE TEAM 🚨](Help-Wanted)** 🔥
-
----
-**[🐞 Report a Bug](https://github.com/crazyrob425/BlacklistedAIProxy/issues)** | **[💻 View Source](https://github.com/crazyrob425/BlacklistedAIProxy)**
-**[💀 Blacklisted Binary](https://github.com/Blacklisted-Binary)**
+- [BlacklistedAIProxy: The Official Wiki](Home#blacklistedaiproxy-the-official-wiki)
+  - [💀 1. What It Is & Why You Need It](Home#-1-what-it-is--why-you-need-it)
+  - [🗺️ 2. How It Works: The Architecture](Home#-2-how-it-works-the-architecture)
+  - [🚀 3. Core Features](Home#-3-core-features)
+  - [🩸 4. History, Lineage & Repurposed Code](Home#-4-history-lineage--repurposed-code)
+    - [The Core Engines](Home#the-core-engines)
+    - [The Desktop UI Stack](Home#the-desktop-ui-stack)
+  - [📖 5. Deployment Guides & Walkthroughs](Home#-5-deployment-guides--walkthroughs)
+    - [🐳 Docker (Recommended for Servers)](Home#-docker-recommended-for-servers)
+    - [🪟 Windows Native (Installer & Portable)](Home#-windows-native-installer--portable)
+    - [🚘 WRB Tauri Desktop App](Home#-wrb-tauri-desktop-app)
+  - [🔌 6. Integrations (Connecting Your Apps)](Home#-6-integrations-connecting-your-apps)
+  - [🛠️ 7. Tips, Tricks & Shortcuts](Home#-7-tips-tricks--shortcuts)
+    - [Hardcode Routing via Path](Home#hardcode-routing-via-path)
+- [Force Gemini](Home#force-gemini)
+- [Force Grok](Home#force-grok)
+    - [System Prompt Injection](Home#system-prompt-injection)
+    - [Plugins](Home#plugins)
+  - [⚠️ 8. Common Issues & Fixes](Home#-8-common-issues--fixes)
+  - [🔮 9. Future Plans & Roadmap](Home#-9-future-plans--roadmap)
+    - [🎞️ Multimodal & Video Gen Pipelines](Home#-multimodal--video-gen-pipelines)
+    - [🛡️ Expanded Auth & Headless Session Extraction](Home#-expanded-auth--headless-session-extraction)
+    - [🕸️ P2P Mesh Network (API Potluck 2.0)](Home#-p2p-mesh-network-api-potluck-20)
+    - [🛒 The Plugin Marketplace](Home#-the-plugin-marketplace)
+    - [🤖 Built-in MCP Swarm Chatbot](Home#-built-in-mcp-swarm-chatbot)
+  - [🤝 10. Call for Collaborators: We Need Hackers](Home#-10-call-for-collaborators-we-need-hackers)
